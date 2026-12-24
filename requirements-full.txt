@@ -1,0 +1,4 @@
+-r requirements-research.txt
+torch==2.13.0
+mlflow-skinny==3.18.2
+scapy==2.8.0

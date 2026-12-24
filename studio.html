@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>SentinelAI — Detection Studio</title>
+<style>@@STYLE@@</style></head>
+<body>
+<header><div class="wrap">
+<button class="brand" data-page="6" aria-label="SentinelAI home"><svg viewBox="0 0 40 44" width="33" height="37"><path fill="#0c2341" d="M20 1 38 8V21Q36 34 20 43 4 34 2 21V8Z"/><path fill="#4fe2bf" d="M10 14 21 9 31 13 27 17 21 15 16 17 30 22 29 27 19 33 9 28 13 24 19 27 24 25 10 20Z"/></svg>Sentinel<span>AI</span></button>
+<nav id="tabs" aria-label="Workspace"></nav>
+<div class="tools"><button id="system" class="light">Python lab</button><button class="solid" data-page="4"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 16V3m-6 6 6-6 6 6M4 15v5h16v-5"/></svg>Score CSV</button></div>
+</div></header>
+<main class="wrap"><div class="row lead"><div><div class="eyebrow"><i></i> CICIDS2017 &nbsp; / &nbsp; Detection studio</div><h1 id="heading"></h1></div>
+<div id="switch" class="seg" aria-label="Evaluation protocol"><button data-split="mixed">Mixed days</button><button data-split="future">Friday holdout</button></div></div>
+<div id="root"></div>
+<footer class="row"><span>SentinelAI &nbsp; / &nbsp; Local analysis &nbsp; · &nbsp; No CSV uploads</span><div class="tools"><button data-act="metrics">Export results</button><button data-act="print">Print report</button></div></footer>
+</main>
+<dialog id="modal"><button aria-label="Close" data-act="close" class="close">×</button><div id="detail"></div></dialog>
+<script id="bundle" type="application/json">@@BUNDLE@@</script>
+<script>@@ENGINE@@</script><script>@@APP@@</script>
+</body></html>

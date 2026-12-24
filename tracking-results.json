@@ -1,0 +1,54 @@
+[
+  {
+    "id": "dd319e83418440e19987c08d16e99216",
+    "status": "FINISHED",
+    "name": "Portable detector challenger",
+    "metrics": {
+      "incumbent_f1": 0.9070490016841233,
+      "threshold": 0.52,
+      "validation_f1": 0.9070490016841233,
+      "validation_fpr": 0.007194071636177125
+    },
+    "params": {
+      "accepted": "False",
+      "input_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seed": "2028",
+      "training": "150000",
+      "validation": "432322"
+    }
+  },
+  {
+    "id": "d41b415037084ba8956b617406fbf5bb",
+    "status": "FINISHED",
+    "name": "Graph and transfer evaluation",
+    "metrics": {
+      "cic18_f1": 0.029566497412501898,
+      "cic18_fpr": 0.0008092386228532312,
+      "cic18_precision": 0.9724943481537303,
+      "cic18_recall": 0.015011443244705136,
+      "graph_f1": 0.6114714121414289,
+      "graph_fpr": 0.004921851427192083,
+      "graph_precision": 0.984335988814713,
+      "graph_recall": 0.4434814812251015,
+      "graph_rule_f1": 0.9885323593803644,
+      "graph_rule_fpr": 0.01017681491762718,
+      "graph_rule_precision": 0.9854974751296834,
+      "graph_rule_recall": 0.9915859934999983,
+      "original_f1": 0.428748775594655,
+      "original_fpr": 0.02665620662603343,
+      "original_precision": 0.8811238495075084,
+      "original_recall": 0.2833003949149081,
+      "unsw_f1": 0.0,
+      "unsw_fpr": 0.0,
+      "unsw_precision": 0.0,
+      "unsw_recall": 0.0
+    },
+    "params": {
+      "friday": "703198",
+      "graph_train": "1695108",
+      "graph_validation": "432322",
+      "minutes": "1",
+      "seed": "2028"
+    }
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "n": 195422,
+  "raw": 195422,
+  "windows": 556,
+  "attacks": 0,
+  "network": {
+    "cm": [
+      0,
+      29619,
+      0,
+      165803
+    ],
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "fpr": 0.15156430698693085
+  },
+  "combined": {
+    "cm": [
+      0,
+      30166,
+      0,
+      165256
+    ],
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "fpr": 0.15436337771591735
+  },
+  "source": "https://huggingface.co/datasets/c01dsnap/CIC-IDS2018/resolve/236baa10495af451de38485123a90f60e7632bbd/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+  "parts": [
+    "e50c190fccc73b65098314491ab3199995f68ba52ce1d91ad1a53b1db92824a0",
+    "3c3f53f279164a25a1ecc6bd17012205a034cda425bdda7c3871009036240321",
+    "485375e633a44aed5cd4f3851bd30f90b65b5ee39d69b61fe280cb268a3a5536",
+    "4554cee6bb5d9593ee193c4bf95c4cc29696004c4220cb7c8cd5002f8d79cec8",
+    "8cc681d83bd08b3a7568fc5a2474f2410721b45403c2b8b55d3f20423df5e722",
+    "a2aa112bce483509ea53970a101cc76da0d67dfb095c870c6509ca9e5e6079e0",
+    "33e2ac622b02a5a635448af37ad1ced9c860df102dd285fa7fa7fc0f27a09ac1",
+    "74a007b6662130454a7eff4f951f73e7e6e867f03728dc74b3bf81286d5045c9"
+  ]
+}

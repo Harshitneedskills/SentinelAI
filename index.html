@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SentinelAI · Security operations</title><link href="/ui.css" rel="stylesheet"><script defer src="/ui.js"></script></head>
+<body>
+<aside><div class="brand"><svg width="35" height="39" viewBox="0 0 36 40" fill="none"><path d="M18 2L33 8V19Q32 30 18 38Q4 30 3 19V8Z" fill="#113e42" stroke="#57e5c3" stroke-width="2"/><path d="M7 20H13L17 11L20 26L23 20H29" stroke="#57e5c3" stroke-width="2.4"/></svg>Sentinel<span>AI</span></div>
+<div class="caption">Workspace</div><nav id="nav"></nav><a href="/" style="padding:10px">← Detection studio</a><footer><div class="dot"></div> Local workspace<p>Data stays on this device</p><a href="/sample.csv" download>Download sample CSV ↓</a></footer></aside>
+<main><header><div><small>Security operations &nbsp; / &nbsp; <span id="crumb"></span></small><h1 id="title">Overview</h1></div>
+<div class="actions"><button id="reset">Load demo</button><button id="export">Export CSV ↓</button><label class="primary" tabindex="0" id="upload">↑ &nbsp; Import CSV<input hidden id="file" type="file" accept=".csv"></label></div></header>
+<div class="context"><span id="source">Loading model…</span><span id="message" role="status"></span></div>
+<div id="view"></div></main>
+<dialog id="drawer"><button class="close" id="close" aria-label="Close">×</button><div id="case"></div></dialog>
+</body></html>
